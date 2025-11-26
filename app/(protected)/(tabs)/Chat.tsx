@@ -6,7 +6,7 @@ import { Link } from "expo-router";
 import { useEffect, useState } from "react";
 import { FlatList, RefreshControl, View } from "react-native";
 import { Query } from "react-native-appwrite";
-import ignore from "ignore";
+
 
 export default function Index() {
   const [chatRooms, setChatRooms] = useState<ChatRoom[]>([]);
